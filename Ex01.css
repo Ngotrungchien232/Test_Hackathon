@@ -1,0 +1,133 @@
+/* Định nghĩa các biến màu sắc và phông chữ */
+:root {
+  --bg-color: #0a0a0a;
+  --btn-color: #d3e97a;
+  --heading-color: #ffffff;
+  --text-color: #c7c7c7;
+  --primary-font: "Bebas Neue", Arial, sans-serif;
+  --secondary-font: "Manrope", Arial, sans-serif;
+  --corner-radius: 12px;
+}
+
+/* Reset CSS cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--secondary-font);
+  color: var(--text-color);
+  font-size: 18px;
+  background-color: var(--bg-color);
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Header và Navigation */
+nav {
+  padding: 24px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav .logo {
+  font-family: var(--primary-font);
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
+nav .desktop-menu {
+  display: flex;
+  gap: 32px;
+}
+
+nav .desktop-menu li {
+  list-style-type: none;
+}
+
+nav .mobile-menu {
+  display: none;
+}
+
+/* Hero Section */
+.page1 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 50px 0;
+  border-bottom: 1px solid white;
+}
+
+.titlebiggest h1 {
+  color: var(--heading-color);
+  font-size: 5cap;
+}
+
+.titlebiggest p {
+  font-size: 15px;
+  opacity: 0.6;
+}
+
+.title button {
+  border-radius: 30px;
+  padding: 15px 30px;
+  background-color: var(--btn-color);
+  color: #0a0a0a;
+  border: none;
+  cursor: pointer;
+}
+
+/* Dự án nổi bật */
+.page2 {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  padding: 80px 0;
+}
+
+.page2-total-title {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.page2-img {
+  padding: 30px;
+  background-color: #1a1a1a;
+  border-radius: var(--corner-radius);
+}
+
+.page2-title span {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid white;
+}
+
+/* Footer */
+.foot {
+  display: flex;
+  justify-content: space-around;
+  gap: 100px;
+  padding: 50px 0 100px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  nav .desktop-menu {
+    display: none;
+  }
+
+  nav .mobile-menu {
+    display: flex;
+  }
+
+  .page1,
+  .page2-total-title,
+  .foot {
+    flex-direction: column;
+    gap: 50px;
+  }
+}
